@@ -71,6 +71,7 @@ def clean_bullet(line: str) -> str:
     item = re.sub(r"^\[[^\]]+\]\s+", "", item)
     item = re.sub(r"\s+by\s+@[A-Za-z0-9-]+$", "", item)
     item = item.replace("`", "")
+    item = re.sub(r"(\*\*|__)(.+?)\1", r"\2", item)
     return item
 
 
@@ -98,6 +99,7 @@ def fallback_notes(body: str) -> list[str]:
         if re.match(r"^\s*[-*]\s+", stripped):
             stripped = clean_bullet(stripped)
         stripped = stripped.replace("`", "")
+        stripped = re.sub(r"(\*\*|__)(.+?)\1", r"\2", stripped)
         if stripped:
             notes.append(stripped)
         if len(notes) >= 4:
@@ -225,7 +227,8 @@ def build_metadata(
 
     body = release.get("body") or ""
     release_notes = extract_section_bullets(
-        body, {"what s changed", "whats changed", "changes"}
+        body,
+        {"what s changed", "whats changed", "changes", "what s new", "whats new"},
     )
     verification_notes = extract_section_bullets(body, {"verification"})
     if not release_notes:

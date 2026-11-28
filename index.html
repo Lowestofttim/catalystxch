@@ -1894,7 +1894,7 @@
             <div class="feature-card">
                 <div class="feature-icon">🔗</div>
                 <div class="feature-title">Sage Wallet Integration</div>
-                <div class="feature-body">Local RPC on port 9257. Your keys never leave Sage, CATalyst just signs offers through it.</div>
+                <div class="feature-body">Local RPC on port 9257. Your keys never leave Sage; CATalyst only asks it to sign offers. If Sage stops responding, Restart Sage reopens it and signs back in.</div>
             </div>
         </div>
     </div>
@@ -2100,10 +2100,8 @@
                 <div class="release-card">
                     <div class="release-label">What changed recently</div>
                     <ul class="release-list" data-release-notes>
-                        <li>This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.</li>
-                        <li>The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.</li>
-                        <li>This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.</li>
-                        <li>**Close the Gap is back, rebuilt for the Dexie-only bot.** You pick a time period and the bot slowly walks its innermost buy and sell offers in from the outside Dexie bid and ask toward a target spread. It can be paused, resumed and stopped at any time. If one of your inner offers is taken, both sides pause, the filled slot is refilled at the edge, and nothing moves again until you resume. Each step is capped, so a target never jumps far in one go, even while paused.</li>
+                        <li>Close the Gap is back, rebuilt around the Dexie offer book. You pick a time period and the bot slowly walks its innermost buy and sell offers in from the outside Dexie bid and ask toward a target spread. You can stop it at any time. If one of your inner offers is taken, both sides pause, the filled slot is refilled at the edge, and nothing moves again until you resume. Each step is capped, so the target never jumps far in one go.</li>
+                        <li>Restart Sage from CATalyst. If Sage stops responding, a "Restart Sage" button by the wallet badge closes and reopens it, then signs back in to your wallet. It refuses while the bot is running, while Coin Prep is working, or while any wallet action is unfinished.</li>
                     </ul>
                 </div>
             </div>
