@@ -1,27 +1,29 @@
 {
   "schema_version": 2,
   "source_repo": "Lowestofttim/catalyst-releases",
-  "generated_at": "2026-11-28T20:27:40Z",
+  "generated_at": "2026-11-28T21:08:51Z",
   "downloads_enabled": true,
   "download_status": "available",
   "latest": {
-    "version": "v1.4.5",
-    "name": "CATalyst v1.4.5",
-    "published_at": "2026-11-28T20:23:07Z",
+    "version": "v1.4.6",
+    "name": "CATalyst v1.4.6",
+    "published_at": "2026-11-28T21:03:26Z",
     "channel": "prerelease",
     "release_notes": [
-      "Start fresh. If CATalyst cannot start because of its saved data, the startup safety screen now offers Start fresh. It renames your current CATalyst data folder to a dated backup next to it (nothing is deleted) and opens CATalyst with a new, empty profile. It is never offered while a wallet action from the last session is still waiting for confirmation, or while the data file needs repair.",
-      "Clear message for data from a newer version. If your data folder was last used by a newer or test version of CATalyst, the screen now says so instead of showing a general startup error."
+      "This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.",
+      "The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.",
+      "This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.",
+      "v1.4.6 fixes the Start fresh button added in v1.4.5. Trading behaviour is unchanged."
     ],
     "verification_notes": [],
     "assets": [
       {
-        "name": "Catalyst-Setup-v1.4.5.exe",
+        "name": "Catalyst-Setup-v1.4.6.exe",
         "platform": "windows",
         "kind": "installer",
-        "size_bytes": 37166898,
-        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.5/Catalyst-Setup-v1.4.5.exe",
-        "sha256": "94e25696c54caab9903c85fd5b49f35ff09b1261e9b8fe7e824c2ab309041996",
+        "size_bytes": 37165494,
+        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.6/Catalyst-Setup-v1.4.6.exe",
+        "sha256": "1d4edb7e3fe745955ffce366d6fcc32f593cbae1dfd5bea219c8e1e66f1fb10a",
         "download_enabled": true,
         "distribution_status": "unsigned_beta",
         "verification": {
@@ -31,28 +33,28 @@
           "signer_thumbprint": null,
           "timestamp_status": "unavailable",
           "update_manifest_status": "valid",
-          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.5/latest.json",
-          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.5/latest.json.sig",
+          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.6/latest.json",
+          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.6/latest.json.sig",
           "evidence_url": null,
           "evidence_sha256": null
         }
       },
       {
-        "name": "catalyst_v1.4.5_amd64.deb",
+        "name": "catalyst_v1.4.6_amd64.deb",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 207783846,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.5/catalyst_v1.4.5_amd64.deb",
-        "sha256": "47435e86d08b1990bee2b445c352b610cde0cb3f8d4b12ea4a81e650717afd1f",
+        "size_bytes": 207760526,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.6/catalyst_v1.4.6_amd64.deb",
+        "sha256": "dac820ebf887d2f82259c159f911fabaace335aa7129bc1accb059a8856098dc",
         "download_enabled": true
       },
       {
-        "name": "Catalyst-linux-v1.4.5-x86_64.AppImage",
+        "name": "Catalyst-linux-v1.4.6-x86_64.AppImage",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 268215488,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.5/Catalyst-linux-v1.4.5-x86_64.AppImage",
-        "sha256": "4f405d636203c363ae24e493e5f2da28a7925ee1305f122ef897a9aff5cdae6c",
+        "size_bytes": 268211392,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.6/Catalyst-linux-v1.4.6-x86_64.AppImage",
+        "sha256": "d3995d27943ecb3c49e0b2c2a1e9ef654a5b731a8e54273491017bac30dbe4aa",
         "download_enabled": true
       }
     ]
