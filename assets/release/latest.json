@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
   "source_repo": "Lowestofttim/catalyst-releases",
-  "generated_at": "2026-11-28T21:08:51Z",
+  "generated_at": "2026-11-28T22:26:34Z",
   "downloads_enabled": true,
   "download_status": "available",
   "latest": {
-    "version": "v1.4.6",
-    "name": "CATalyst v1.4.6",
-    "published_at": "2026-11-28T21:03:26Z",
+    "version": "v1.4.7",
+    "name": "CATalyst v1.4.7",
+    "published_at": "2026-11-28T22:21:38Z",
     "channel": "prerelease",
     "release_notes": [
       "This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.",
       "The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.",
       "This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.",
-      "v1.4.6 fixes the Start fresh button added in v1.4.5. Trading behaviour is unchanged."
+      "v1.4.7 brings back the Splash step on every startup. Trading behaviour is unchanged."
     ],
     "verification_notes": [],
     "assets": [
       {
-        "name": "Catalyst-Setup-v1.4.6.exe",
+        "name": "Catalyst-Setup-v1.4.7.exe",
         "platform": "windows",
         "kind": "installer",
-        "size_bytes": 37165494,
-        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.6/Catalyst-Setup-v1.4.6.exe",
-        "sha256": "1d4edb7e3fe745955ffce366d6fcc32f593cbae1dfd5bea219c8e1e66f1fb10a",
+        "size_bytes": 37167315,
+        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.7/Catalyst-Setup-v1.4.7.exe",
+        "sha256": "cf233fc60edc63c84be894bf9cfc6a34864deb59911df468cd4edfb873831e7a",
         "download_enabled": true,
         "distribution_status": "unsigned_beta",
         "verification": {
@@ -33,28 +33,28 @@
           "signer_thumbprint": null,
           "timestamp_status": "unavailable",
           "update_manifest_status": "valid",
-          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.6/latest.json",
-          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.6/latest.json.sig",
+          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.7/latest.json",
+          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.7/latest.json.sig",
           "evidence_url": null,
           "evidence_sha256": null
         }
       },
       {
-        "name": "catalyst_v1.4.6_amd64.deb",
+        "name": "catalyst_v1.4.7_amd64.deb",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 207760526,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.6/catalyst_v1.4.6_amd64.deb",
-        "sha256": "dac820ebf887d2f82259c159f911fabaace335aa7129bc1accb059a8856098dc",
+        "size_bytes": 207761156,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.7/catalyst_v1.4.7_amd64.deb",
+        "sha256": "71ab0f0e520b060e8b50b60c22a9bc9b25b06a3f5a25d1ecd7a06c1aab88539c",
         "download_enabled": true
       },
       {
-        "name": "Catalyst-linux-v1.4.6-x86_64.AppImage",
+        "name": "Catalyst-linux-v1.4.7-x86_64.AppImage",
         "platform": "linux",
         "kind": "installer",
         "size_bytes": 268211392,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.6/Catalyst-linux-v1.4.6-x86_64.AppImage",
-        "sha256": "d3995d27943ecb3c49e0b2c2a1e9ef654a5b731a8e54273491017bac30dbe4aa",
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.7/Catalyst-linux-v1.4.7-x86_64.AppImage",
+        "sha256": "ba00efbb53142b0dc44f218ff16b614816aae9a71e005a2e374744f1213febe8",
         "download_enabled": true
       }
     ]
