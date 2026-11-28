@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
   "source_repo": "Lowestofttim/catalyst-releases",
-  "generated_at": "2026-11-28T14:49:11Z",
+  "generated_at": "2026-11-28T15:19:36Z",
   "downloads_enabled": true,
   "download_status": "available",
   "latest": {
-    "version": "v1.4.3",
-    "name": "CATalyst v1.4.3",
-    "published_at": "2026-11-28T13:51:00Z",
+    "version": "v1.4.4",
+    "name": "CATalyst v1.4.4",
+    "published_at": "2026-11-28T15:13:23Z",
     "channel": "prerelease",
     "release_notes": [
-      "Close the Gap is back, rebuilt around the Dexie offer book. You pick a time period and the bot slowly walks its innermost buy and sell offers in from the outside Dexie bid and ask toward a target spread. You can stop it at any time. If one of your inner offers is taken, both sides pause, the filled slot is refilled at the edge, and nothing moves again until you resume. Each step is capped, so the target never jumps far in one go.",
-      "Restart Sage from CATalyst. If Sage stops responding, a \"Restart Sage\" button by the wallet badge closes and reopens it, then signs back in to your wallet. It refuses while the bot is running, while Coin Prep is working, or while any wallet action is unfinished."
+      "Close the Gap help. A new Close the Gap tab in Help explains where it lives (Settings > Live), what it needs, how the duration and capped steps work, and what happens after a fill. Its tooltip now says that a fill pauses both sides until you press Resume, that there is no manual pause, and that Stop returns the inner offers to the edge.",
+      "Restart Sage help. The Sage Wallet and Troubleshooting help, and the button's tooltip, explain when to use Restart Sage and when it will refuse."
     ],
     "verification_notes": [],
     "assets": [
       {
-        "name": "Catalyst-Setup-v1.4.3.exe",
+        "name": "Catalyst-Setup-v1.4.4.exe",
         "platform": "windows",
         "kind": "installer",
-        "size_bytes": 37157265,
-        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.3/Catalyst-Setup-v1.4.3.exe",
-        "sha256": "1257e772d8bf772fdb5cddf13d439b17510d60395b3786bd4f7a1fdc79f43ede",
+        "size_bytes": 37157559,
+        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.4/Catalyst-Setup-v1.4.4.exe",
+        "sha256": "c43534a282d3ba2564764a8d36440cb8d5df13c9005718bd15828108e0111bf0",
         "download_enabled": true,
         "distribution_status": "unsigned_beta",
         "verification": {
@@ -31,28 +31,28 @@
           "signer_thumbprint": null,
           "timestamp_status": "unavailable",
           "update_manifest_status": "valid",
-          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.3/latest.json",
-          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.3/latest.json.sig",
+          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.4/latest.json",
+          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.4/latest.json.sig",
           "evidence_url": null,
           "evidence_sha256": null
         }
       },
       {
-        "name": "catalyst_v1.4.3_amd64.deb",
+        "name": "catalyst_v1.4.4_amd64.deb",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 207748002,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.3/catalyst_v1.4.3_amd64.deb",
-        "sha256": "6f216afd437f4a7d5141be75103b0969f68e04cb1556213ac533502a4b14d9a4",
+        "size_bytes": 207751824,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.4/catalyst_v1.4.4_amd64.deb",
+        "sha256": "c7cfd44a81550bfe2faed463aa6b85407bb0f6aa8a0c00589ce954e1016d8d66",
         "download_enabled": true
       },
       {
-        "name": "Catalyst-linux-v1.4.3-x86_64.AppImage",
+        "name": "Catalyst-linux-v1.4.4-x86_64.AppImage",
         "platform": "linux",
         "kind": "installer",
         "size_bytes": 268203200,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.3/Catalyst-linux-v1.4.3-x86_64.AppImage",
-        "sha256": "9cd004afe38d4c826f48290a97941d116bcf1f76838af0f251738272054de692",
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.4/Catalyst-linux-v1.4.4-x86_64.AppImage",
+        "sha256": "4faa1efc83a05ae45eef6fa4f7983a5832f8934a1222153d0e81c85ee887b06c",
         "download_enabled": true
       }
     ]
