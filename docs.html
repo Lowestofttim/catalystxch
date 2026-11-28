@@ -66,8 +66,8 @@
         <li>Use the <a href="index.html#download">CATalyst download panel</a> only when it explicitly lists the v1.4 Dexie beta. Windows and Linux downloads point to official GitHub Releases.</li>
         <li>Compare the downloaded package's SHA-256 with the value on the page and its release sidecar before running it.</li>
         <li>On Windows, you may see a blue “Windows protected your PC” screen because the beta installer does not yet have a verified Windows publisher certificate. If the download came from this page and its SHA-256 matches, choose More info, check the app name, then Run anyway. Stop if Windows or your antivirus reports malware or potentially unwanted software.</li>
-        <li>On Linux x86-64, Ubuntu/Debian users can choose the <code>.deb</code>. The <a href="https://github.com/catalystxch/catalyst-bot/releases/tag/v1.4.1" rel="noopener">exact source release</a> also has an AppImage and tarball. The packages follow the PyInstaller, AppImage and Debian build path used for the earlier working Linux release.</li>
-        <li>In the download directory, verify the Debian package with <code>sha256sum -c catalyst_v1.4.1_amd64.deb.sha256</code>, then install it using <code>sudo apt install ./catalyst_v1.4.1_amd64.deb</code>. Or verify the matching AppImage sidecar, run <code>chmod +x Catalyst-linux-v1.4.1-x86_64.AppImage</code>, and launch the AppImage. Some distributions need FUSE 2 for AppImage; extract-and-run mode is available when FUSE is absent.</li>
+        <li>On Linux x86-64, Ubuntu/Debian users can choose the <code>.deb</code>. The <a href="https://github.com/catalystxch/catalyst-bot/releases/tag/v1.4.3" rel="noopener">exact source release</a> also has an AppImage and tarball. The packages follow the PyInstaller, AppImage and Debian build path used for the earlier working Linux release.</li>
+        <li>In the download directory, verify the Debian package with <code>sha256sum -c catalyst_v1.4.3_amd64.deb.sha256</code>, then install it using <code>sudo apt install ./catalyst_v1.4.3_amd64.deb</code>. Or verify the matching AppImage sidecar, run <code>chmod +x Catalyst-linux-v1.4.1-x86_64.AppImage</code>, and launch the AppImage. Some distributions need FUSE 2 for AppImage; extract-and-run mode is available when FUSE is absent.</li>
       </ol>
     </section>
     <section>
@@ -96,6 +96,7 @@
       <h2>4. Coin preparation and offers</h2>
       <p>Each offer needs suitable wallet coins. Coin Prep can split coins and may cancel existing offers first. Its estimated network fee and spending ceiling require a separate approval. Review the on-screen summary and recovery state before repeating any interrupted operation.</p>
       <p>Once running, compare CATalyst's Offers view with Sage's wallet offers and the Dexie links. A posted offer may take time to appear in a public indexer; Sage and confirmed chain state are authoritative for wallet effects.</p>
+      <p><strong>Close the Gap</strong> is an optional, operator-started test on the Dashboard. You choose a time period and a target spread, and the bot slowly walks its innermost buy and sell offers in from the outside Dexie bid and ask. Each step is capped. If an inner offer is taken, both sides pause and nothing moves again until you resume. You can pause, resume or stop it at any time; stopping returns the inner offers to the edge.</p>
       <p>Splash P2P is an optional offer broadcasting path in Settings. It starts off for new installs and can share your signed offers with peers when enabled. A running local Splash node does not by itself prove that peers received an offer; check peer status and exact offer rediscovery before relying on broadcast reach.</p>
     </section>
     <section>
