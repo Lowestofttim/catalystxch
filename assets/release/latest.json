@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
   "source_repo": "Lowestofttim/catalyst-releases",
-  "generated_at": "2026-11-29T07:32:54Z",
+  "generated_at": "2026-11-29T12:56:43Z",
   "downloads_enabled": true,
   "download_status": "available",
   "latest": {
-    "version": "v1.4.9",
-    "name": "CATalyst v1.4.9",
-    "published_at": "2026-11-29T07:28:12Z",
+    "version": "v1.4.10",
+    "name": "CATalyst v1.4.10",
+    "published_at": "2026-11-29T12:48:28Z",
     "channel": "prerelease",
     "release_notes": [
       "This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.",
       "The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.",
       "This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.",
-      "v1.4.9 fixes a fresh-install problem found in the first live run of v1.4.8. Trading behaviour is otherwise unchanged."
+      "v1.4.10 fixes how the bot prices a replacement offer after a fill. It was found in the first live fill on v1.4.9."
     ],
     "verification_notes": [],
     "assets": [
       {
-        "name": "Catalyst-Setup-v1.4.9.exe",
+        "name": "Catalyst-Setup-v1.4.10.exe",
         "platform": "windows",
         "kind": "installer",
-        "size_bytes": 37168316,
-        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.9/Catalyst-Setup-v1.4.9.exe",
-        "sha256": "44da4f8867e7ae24c4f56d94870083cb1488483d0de7269ca6cbe13936694113",
+        "size_bytes": 37167444,
+        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.10/Catalyst-Setup-v1.4.10.exe",
+        "sha256": "db75334e9215c60b19ec83ada5024852f965312c075fde0b643691d05dd39806",
         "download_enabled": true,
         "distribution_status": "unsigned_beta",
         "verification": {
@@ -33,28 +33,28 @@
           "signer_thumbprint": null,
           "timestamp_status": "unavailable",
           "update_manifest_status": "valid",
-          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.9/latest.json",
-          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.9/latest.json.sig",
+          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.10/latest.json",
+          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.10/latest.json.sig",
           "evidence_url": null,
           "evidence_sha256": null
         }
       },
       {
-        "name": "catalyst_v1.4.9_amd64.deb",
+        "name": "catalyst_v1.4.10_amd64.deb",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 207773558,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.9/catalyst_v1.4.9_amd64.deb",
-        "sha256": "26f0b081d6d549b264c5b7d171b2c0d7491d05a4e0c7a7e5a28f933740655cf8",
+        "size_bytes": 207710312,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.10/catalyst_v1.4.10_amd64.deb",
+        "sha256": "109ffa619027c81f52d74e41882b65d61380c27feebe9554702a428b0da93328",
         "download_enabled": true
       },
       {
-        "name": "Catalyst-linux-v1.4.9-x86_64.AppImage",
+        "name": "Catalyst-linux-v1.4.10-x86_64.AppImage",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 268215488,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.9/Catalyst-linux-v1.4.9-x86_64.AppImage",
-        "sha256": "890be555f13e605da83f7e37e4e877b47d125070d5985e65e035a5c0a3024588",
+        "size_bytes": 268219584,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.10/Catalyst-linux-v1.4.10-x86_64.AppImage",
+        "sha256": "be32059ce96caedbd4d62c2952b810567bfa51646e4b7096055b71008975da9d",
         "download_enabled": true
       }
     ]
