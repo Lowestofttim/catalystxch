@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
   "source_repo": "Lowestofttim/catalyst-releases",
-  "generated_at": "2026-11-29T21:04:22Z",
+  "generated_at": "2026-11-30T18:04:38Z",
   "downloads_enabled": true,
   "download_status": "available",
   "latest": {
-    "version": "v1.4.11",
-    "name": "CATalyst v1.4.11",
-    "published_at": "2026-11-29T21:01:11Z",
+    "version": "v1.4.12",
+    "name": "CATalyst v1.4.12",
+    "published_at": "2026-11-30T18:01:10Z",
     "channel": "prerelease",
     "release_notes": [
       "This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.",
       "The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.",
       "This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.",
-      "v1.4.11 fixes a way the bot could go read-only after a fill. It was found live on v1.4.10."
+      "v1.4.12 fixes two problems found live on 2026-11-30."
     ],
     "verification_notes": [],
     "assets": [
       {
-        "name": "Catalyst-Setup-v1.4.11.exe",
+        "name": "Catalyst-Setup-v1.4.12.exe",
         "platform": "windows",
         "kind": "installer",
-        "size_bytes": 37169784,
-        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.11/Catalyst-Setup-v1.4.11.exe",
-        "sha256": "a015f9c627a61ae47a85aae17c0725b881883d903abac1b4a7f4885f037eb3c7",
+        "size_bytes": 37171258,
+        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.12/Catalyst-Setup-v1.4.12.exe",
+        "sha256": "4cbbbeb85a279a9ac2213e3c6ee69c33d6675d87ffcc5722889c474a2bdf93a0",
         "download_enabled": true,
         "distribution_status": "unsigned_beta",
         "verification": {
@@ -33,28 +33,28 @@
           "signer_thumbprint": null,
           "timestamp_status": "unavailable",
           "update_manifest_status": "valid",
-          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.11/latest.json",
-          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.11/latest.json.sig",
+          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.12/latest.json",
+          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.12/latest.json.sig",
           "evidence_url": null,
           "evidence_sha256": null
         }
       },
       {
-        "name": "catalyst_v1.4.11_amd64.deb",
+        "name": "catalyst_v1.4.12_amd64.deb",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 207727616,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.11/catalyst_v1.4.11_amd64.deb",
-        "sha256": "a39efafcd0caa05ac0bb5b94ffc4920a4a4cca5d0c7c049b14b80936031d34d5",
+        "size_bytes": 207760338,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.12/catalyst_v1.4.12_amd64.deb",
+        "sha256": "32017b4b87b61f11267eee99ed98d7ee9825ea29acbf9c67287529cf70f7c4cf",
         "download_enabled": true
       },
       {
-        "name": "Catalyst-linux-v1.4.11-x86_64.AppImage",
+        "name": "Catalyst-linux-v1.4.12-x86_64.AppImage",
         "platform": "linux",
         "kind": "installer",
         "size_bytes": 268219584,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.11/Catalyst-linux-v1.4.11-x86_64.AppImage",
-        "sha256": "347aee45c6c4679cc63efc561a86897ab6a77ad123e113febd6507072345cdfd",
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.12/Catalyst-linux-v1.4.12-x86_64.AppImage",
+        "sha256": "1c1692b40ce590d6e75fe37be08d0c4063e93c809f5d3eea106042cd2e708e96",
         "download_enabled": true
       }
     ]
