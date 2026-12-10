@@ -1,29 +1,34 @@
 {
   "schema_version": 2,
   "source_repo": "Lowestofttim/catalyst-releases",
-  "generated_at": "2026-12-02T04:52:48Z",
+  "generated_at": "2026-12-10T11:04:53Z",
   "downloads_enabled": true,
   "download_status": "available",
   "latest": {
-    "version": "v1.4.14",
-    "name": "CATalyst v1.4.14",
-    "published_at": "2026-12-02T04:48:10Z",
+    "version": "v1.4.15",
+    "name": "CATalyst v1.4.15",
+    "published_at": "2026-12-05T05:01:50Z",
     "channel": "prerelease",
     "release_notes": [
-      "This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.",
-      "The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.",
-      "This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.",
-      "v1.4.14 makes a Sage wallet switch obvious. It was found live on v1.4.13."
+      "Name the failed check behind UNSIGNED_EFFECT_NOT_INSPECTABLE (#289) by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/290",
+      "Fix WALLET_IDENTITY_STALE and over-block projections in fee preview (#289) by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/291",
+      "Remember per-side reserve percentages and reapply them in Smart Settings by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/298",
+      "Refit sell sizes after the offer-book policy widens the spread (#299) by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/300",
+      "Stop one off-price trade from setting a 300% spread by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/301",
+      "Give every Coin Prep fee review its full minute by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/302",
+      "Update Spacescan setup page and API calls; small live-log fixes by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/303",
+      "Stop top-up pool rebuilds stealing fresh coins; let empty tiers rebuild by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/304",
+      "Let offers-per-side inputs go up to 200 by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/305"
     ],
     "verification_notes": [],
     "assets": [
       {
-        "name": "Catalyst-Setup-v1.4.14.exe",
+        "name": "Catalyst-Setup-v1.4.15.exe",
         "platform": "windows",
         "kind": "installer",
-        "size_bytes": 37175206,
-        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.14/Catalyst-Setup-v1.4.14.exe",
-        "sha256": "7c31ebdf08600bace70e51da5f6a414a39d9be6d1b69d795320cd45b525d4daf",
+        "size_bytes": 37190815,
+        "download_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.15/Catalyst-Setup-v1.4.15.exe",
+        "sha256": "475c660d6bc4d6fea6f94be39b9c50da5d04b65f477ed5c2bd4f62d305033544",
         "download_enabled": true,
         "distribution_status": "unsigned_beta",
         "verification": {
@@ -33,28 +38,28 @@
           "signer_thumbprint": null,
           "timestamp_status": "unavailable",
           "update_manifest_status": "valid",
-          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.14/latest.json",
-          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.14/latest.json.sig",
+          "update_manifest_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.15/latest.json",
+          "update_manifest_signature_url": "https://github.com/Lowestofttim/catalyst-releases/releases/download/v1.4.15/latest.json.sig",
           "evidence_url": null,
           "evidence_sha256": null
         }
       },
       {
-        "name": "catalyst_v1.4.14_amd64.deb",
+        "name": "catalyst_v1.4.15_amd64.deb",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 207797740,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.14/catalyst_v1.4.14_amd64.deb",
-        "sha256": "6e2cf5222132c165a882548d278b5eb5018fdfa757183b4238a8fde27cf89cd9",
+        "size_bytes": 207788934,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.15/catalyst_v1.4.15_amd64.deb",
+        "sha256": "ded92f0e0da896b421baf94b613cb3446e56e33d9c0334007e84d9ba03cd5917",
         "download_enabled": true
       },
       {
-        "name": "Catalyst-linux-v1.4.14-x86_64.AppImage",
+        "name": "Catalyst-linux-v1.4.15-x86_64.AppImage",
         "platform": "linux",
         "kind": "installer",
-        "size_bytes": 268219584,
-        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.14/Catalyst-linux-v1.4.14-x86_64.AppImage",
-        "sha256": "e56a2b8a0eb6a73626980515399e3f652552a83343424d6ccf1abe7804151bf5",
+        "size_bytes": 268244160,
+        "download_url": "https://github.com/catalystxch/catalyst-bot/releases/download/v1.4.15/Catalyst-linux-v1.4.15-x86_64.AppImage",
+        "sha256": "6e3f3fd390714290d495d748d685985ed2e48ff05ba62eae5e79d2de4ec36899",
         "download_enabled": true
       }
     ]

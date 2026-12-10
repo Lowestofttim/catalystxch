@@ -1660,7 +1660,7 @@
             <div class="hero-copy">
                 <span class="hero-eyebrow">
                     <span class="dot"></span>
-                    <span data-release-eyebrow>Windows/Linux downloads available - current release v1.4.14</span>
+                    <span data-release-eyebrow>Windows/Linux downloads available - current release v1.4.15</span>
                 </span>
                 <h1 class="hero-title">
                     Automated <span class="tag-accent">market making</span><br>
@@ -2093,17 +2093,22 @@
             <div class="release-status">
                 <div class="release-card">
                     <div class="release-label">Latest packaged build</div>
-                    <div class="release-name" data-release-name>CATalyst v1.4.14</div>
-                    <div class="release-version" data-release-version>v1.4.14</div>
-                    <div class="release-meta" data-release-meta>Tester beta - published 2 Dec 2026 - windows/linux downloads available</div>
+                    <div class="release-name" data-release-name>CATalyst v1.4.15</div>
+                    <div class="release-version" data-release-version>v1.4.15</div>
+                    <div class="release-meta" data-release-meta>Tester beta - published 5 Dec 2026 - windows/linux downloads available</div>
                 </div>
                 <div class="release-card">
                     <div class="release-label">What changed recently</div>
                     <ul class="release-list" data-release-notes>
-                        <li>This update installs an intentionally unsigned Windows beta. Microsoft SmartScreen may show the normal blue warning. Verify the SHA-256 sidecar before choosing More info and Run anyway.</li>
-                        <li>The installer has no Authenticode publisher signature; only this update manifest is cryptographically signed.</li>
-                        <li>This is an opt-in Windows and Linux beta for testers. It is not a general public-readiness claim or an unattended-trading recommendation. Use a separate test wallet funded only with amounts you can afford to lose, and back up an existing CATalyst profile before upgrading.</li>
-                        <li>v1.4.14 makes a Sage wallet switch obvious. It was found live on v1.4.13.</li>
+                        <li>Name the failed check behind UNSIGNED_EFFECT_NOT_INSPECTABLE (#289) by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/290</li>
+                        <li>Fix WALLET_IDENTITY_STALE and over-block projections in fee preview (#289) by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/291</li>
+                        <li>Remember per-side reserve percentages and reapply them in Smart Settings by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/298</li>
+                        <li>Refit sell sizes after the offer-book policy widens the spread (#299) by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/300</li>
+                        <li>Stop one off-price trade from setting a 300% spread by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/301</li>
+                        <li>Give every Coin Prep fee review its full minute by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/302</li>
+                        <li>Update Spacescan setup page and API calls; small live-log fixes by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/303</li>
+                        <li>Stop top-up pool rebuilds stealing fresh coins; let empty tiers rebuild by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/304</li>
+                        <li>Let offers-per-side inputs go up to 200 by @Lowestofttim in https://github.com/catalystxch/catalyst-bot/pull/305</li>
                     </ul>
                 </div>
             </div>
@@ -2130,11 +2135,11 @@
             <div class="download-details">
                 <div class="download-detail">
                     <div class="download-detail-label">Installer</div>
-                    <div class="download-detail-value"><span data-release-download-name>Catalyst-Setup-v1.4.14.exe</span></div>
+                    <div class="download-detail-value"><span data-release-download-name>Catalyst-Setup-v1.4.15.exe</span></div>
                 </div>
                 <div class="download-detail">
                     <div class="download-detail-label">Windows SHA-256</div>
-                    <div class="download-detail-value" data-release-sha256>7c31ebdf08600bace70e51da5f6a414a39d9be6d1b69d795320cd45b525d4daf</div>
+                    <div class="download-detail-value" data-release-sha256>475c660d6bc4d6fea6f94be39b9c50da5d04b65f477ed5c2bd4f62d305033544</div>
                 </div>
                 <div class="download-detail">
                     <div class="download-detail-label">Windows signature</div>
@@ -2146,7 +2151,7 @@
                 </div>
                 <div class="download-detail">
                     <div class="download-detail-label">Linux SHA-256</div>
-                    <div class="download-detail-value" data-release-linux-sha256>6e2cf5222132c165a882548d278b5eb5018fdfa757183b4238a8fde27cf89cd9</div>
+                    <div class="download-detail-value" data-release-linux-sha256>ded92f0e0da896b421baf94b613cb3446e56e33d9c0334007e84d9ba03cd5917</div>
                 </div>
             </div>
             <div class="download-security">
@@ -2300,7 +2305,7 @@
     </div>
 </footer>
 
-<script src="assets/release.js?v=v1.4.14" defer></script>
+<script src="assets/release.js?v=v1.4.15" defer></script>
 
 </body>
 </html>
